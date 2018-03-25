@@ -2,7 +2,8 @@ Welcome to the 360VideoTruckCam wiki!
 
 Our project is to make a 360 degree birds-eye view camera setup for a semi truck that will take into account the angle between the truck and cab ("kink angle") when updating the image in real time. 
 
-Our project is for the PSU ECE Capstone program and the initial proposal can be found [here](http://web.cecs.pdx.edu/~faustm/capstone/projectdescriptions/2018/d4071724-9478-408e-97fa-e454f1c24ba0/Capstone.pdf):
+Our project is for the PSU ECE Capstone program and the initial proposal can be found here:  
+[**PSU Capstone Project - 360 Camera for Daimler truck**](http://web.cecs.pdx.edu/~faustm/capstone/projectdescriptions/2018/d4071724-9478-408e-97fa-e454f1c24ba0/Capstone.pdf)
 
 Our project changed quite a bit from the first proposal. After meeting with Daimler we decided to choose between three projects (below) We choose to do the first project **360 view for articulated vehicle**.
 

@@ -26,7 +26,7 @@ When looking at just the 1st section of the final output you can see when the tr
 
 We have two methods for stitching in Python using OpenCV. Here, they are called 'Stitcher' and 'video_splice':
 
-![truck angles with mask](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/stitcher.png)
+![stitcher flowchart](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/stitcher.png)
 
-![truck angles with mask](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/video_splice.png)
+![video_splice flowchart](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/video_splice.png)
 

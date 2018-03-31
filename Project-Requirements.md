@@ -25,5 +25,9 @@ We settled on these final requirements for the project:
 
 We may not be able to get access to a full size truck for the system so currently the plan is to implement this system on a model truck and show that it can be scaled up to a full size truck with minimal effort.
 
+We also would like these "nice to have" features:
+* Use camera and image processing to calculate the angle
+
+
 Our current up-to date product design document can be read here:  
 [**360 Bird’s Eye View Camera with Kink Angle Compensation for Daimler Trucks NA**](https://docs.google.com/document/d/10L4rCyoqqRNUjBkVbTGQeE_ivlDIU7ulO60c5zavH9I/edit?usp=sharing).

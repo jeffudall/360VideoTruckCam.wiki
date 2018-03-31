@@ -12,4 +12,5 @@ Here is a high-level flow chart of our system:
 ![high level flow chart](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/high_level_flow_chart.png)
 
 This image illustrates how the final output would based on several cameras (left) spliced together (center) and then displayed on a screen for the driver (right).
+
 ![output display](https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/display_output.JPG?raw=true)

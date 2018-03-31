@@ -11,5 +11,5 @@ While there have been 360-bird's eye view cameras for cars and trucks for someti
 Here is a high-level flow chart of our system:
 ![high level flow chart](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/high_level_flow_chart.png)
 
-The final output would be displayed on a screen for the driver:
+This image illustrates how the final output would based on several cameras (left) spliced together (center) and then displayed on a screen for the driver (right).
 ![output display](https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/display_output.JPG?raw=true)

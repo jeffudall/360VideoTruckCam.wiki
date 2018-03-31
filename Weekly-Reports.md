@@ -9,7 +9,7 @@
 - <b>Current week:</b>  
 
 ### Jeffrey Udall 
-- <b>Past week:</b> Added Weekly Reports page to Wiki. Updated schedule file in MS Project.     
+- <b>Past week:</b> Added Weekly Reports page, Block Diagrams page, and Display Diagrams to Wiki and updated the Project Requirements and Home pages. Updated schedule file in MS Project.     
 - <b>Current week:</b>
 
 ### James Witcher

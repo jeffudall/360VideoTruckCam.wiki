@@ -11,7 +11,7 @@ This image illustrates how the cameras on the truck would change their view of t
 
 ![truck angles](https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/truck_angles.png?raw=true)
 
-The kink angle would necessitate changing the camera feeds used for the front parts of the image based on the angle of truck and trailer.
+The kink angle would necessitate changing the camera feeds (1-8) used for the front parts of the image based on the angle of truck and trailer.
 
 ![truck angles with mask](https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/truck-mock-up-rlc.jpg)
 

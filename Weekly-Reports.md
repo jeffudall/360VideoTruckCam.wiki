@@ -10,7 +10,7 @@
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Added Weekly Reports page, Block Diagrams page, and Display Diagrams to Wiki and updated the Project Requirements and Home pages. Updated schedule file in MS Project.     
-- <b>Current week:</b>
+- <b>Current week:</b> Meetup with team and Dan to plan out Spring term 
 
 ### James Witcher
 - <b>Past week:</b>   

@@ -1,8 +1,8 @@
 
-Our project is for the PSU ECE Capstone program and the initial proposal can be found here:  
+Our project is for the PSU ECE Capstone program and the initial document from Daimler can be found here:  
 [**PSU Capstone Project - 360 Camera for Daimler truck**](http://web.cecs.pdx.edu/~faustm/capstone/projectdescriptions/2018/d4071724-9478-408e-97fa-e454f1c24ba0/Capstone.pdf)
 
-Our project changed quite a bit from the first proposal. After meeting with Daimler we decided to choose between three projects (below) We choose to do the first project **360 view for articulated vehicle**.
+Our project changed quite a bit from this first document. After meeting with Daimler we decided to choose between three projects (below) We choose the first project **360 view for articulated vehicle**.
 
 ## Proposals for CV Project:
 ### 360 view for articulated vehicle

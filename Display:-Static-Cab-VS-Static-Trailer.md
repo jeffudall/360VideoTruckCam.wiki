@@ -14,9 +14,9 @@ The following images show how the camera views would change on the truck part of
 We made a couple of animations showing the different options:
 <p>
 <p>
-<img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/cab/cab_steady.gif" height="400" width="200"> <img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/trailer/trailer_steady.gif" height="400" width="200">
+<img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/trailer/trailer_steady.gif" height="400" width="200"> <img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/cab/cab_steady.gif" height="400" width="200"> 
 </p>
-Cab Static (left) and Trailer Static (right)  
+Trailer Static (left) and Cab Static (right)  
 <br>
 <br>
 <p>

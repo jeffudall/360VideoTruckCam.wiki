@@ -1,8 +1,14 @@
 ## Week 1 - Sunday, April 1, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:</b> 
+1. Began design for object detection classifier.
+2. Tested algorithms for video_splice and stitcher APIs.
+3. Wrote video_splice and stitcher programs. 
+- <b>Current week:</b>  
+1. Tested video_splice program with 3 cameras.
+2. Tested corner detection program with 4 cameras.
+3. Began modifying video_splice program to incorporate 4 cameras. 
 
 ### Bruce Griffin
 - <b>Past week:</b>   

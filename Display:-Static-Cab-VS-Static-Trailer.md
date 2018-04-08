@@ -4,18 +4,20 @@ Our original mock ups show the trailer static and the cab moving as this would b
 
 The following images show how the camera views would change on the truck part of the image as the truck make the turn around the corner.
 <p>
-<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/01.JPG" align="left" height="815" width="771" >  
-<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/02.JPG" align="left" height="765" width="595" >  
-<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/03.JPG" align="left" height="789" width="575" >  
-<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/04.JPG" align="left" height="365" width="570" >  
+<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/01.JPG"  height="815" width="771" >  
+<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/02.JPG"  height="765" width="595" >  
+<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/03.JPG"  height="789" width="575" >  
+<img src="https://raw.githubusercontent.com/jeffudall/360VideoTruckCam/master/Images/static_cab_VS_trailer/04.JPG"  height="365" width="570" >  
 </p>
 
 <p>
 We made a couple of animations showing the different options:
 <p>
 <p>
-<img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/cab/cab_steady.gif" height="800" width="400"> <img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/trailer/trailer_steady.gif" height="800" width="400">
+<img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/cab/cab_steady.gif" height="400" width="200"> <img src="https://github.com/jeffudall/360VideoTruckCam/blob/master/Images/static_cab_VS_trailer/trailer/trailer_steady.gif" height="400" width="200">
 </p>
-Cab Static (left) and Trailer Static (right)
-
-In the end we decided that having the cab static and the trailer move worked better for how our code was set up and also would correspond to the feedback from Daimler. This may change later, but for now we are planning on making the cab static.
+Cab Static (left) and Trailer Static (right)  
+<br>
+<br>
+<p>
+In the end we decided that having the cab static and the trailer move worked better for how our code was set up and also would correspond to the feedback from Daimler. This may change later, but for now we are planning on making the cab static.</p>

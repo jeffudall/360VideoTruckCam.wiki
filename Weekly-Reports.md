@@ -19,8 +19,8 @@
 - <b>Current week:</b> Meetup with team and Dan to plan out Spring term 
 
 ### James Witcher
-- <b>Past week:</b>   
-- <b>Current week:</b>
+- <b>Past week:</b>  Researched different methods to measure the kink angle came up with several possibilities. 
+- <b>Current week:</b> Spoke with group about possibilities, we decided to order 3 different sensors and measure performance.
 
 
 ***
@@ -39,8 +39,8 @@
 - <b>Current week:</b> Made static trailer VS cab images and added page to wiki showing options
 
 ### James Witcher
-- <b>Past week:</b>   
-- <b>Current week:</b>
+- <b>Past week:</b> Team meeting Thursday. Gyro sensor tested. This is our worst performer.   
+- <b>Current week:</b> Potentiometer tested. Wrong sensor, I have logarithmic potentiometer. Need a linear encoder to measure angle properly.
 
 
 ***

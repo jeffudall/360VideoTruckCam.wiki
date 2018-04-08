@@ -29,8 +29,8 @@
 - <b>Current week:</b>  
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
-- <b>Current week:</b>
+- <b>Past week:</b> Met with team on Thursday. Researched truck models. Photographed truck toy model for static cab VS trailer comparison  
+- <b>Current week:</b> Made static trailer VS cab images and added page to wiki showing options
 
 ### James Witcher
 - <b>Past week:</b>   

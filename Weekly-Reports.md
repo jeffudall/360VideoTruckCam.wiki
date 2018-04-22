@@ -53,8 +53,14 @@
 ## Week 3 - Sunday, April 15, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>Current week:</b>
+- <b>Past week:
+1. Integrated 6 cameras using the video_splice program.
+2. Created algorithm for training the blind-spot detector. 
+3. Tested warping program for 3 cameras. </b>   
+- <b>Current week:
+1. Helped develop the overlay program for handling the kink angle.
+2. Began creation of the training set and target for the blind-spot object detection classifier.
+3. Started developing a program to improve the frame-rate. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   

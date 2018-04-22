@@ -31,7 +31,7 @@
 1. Tested video_splice program with 3 cameras.
 2. Tested corner detection program with 4 cameras.
 3. Began modifying video_splice program to incorporate 4 cameras.    
-- <b>Current week:</b>>  
+- <b>Current week:</b>  
 1. Integrated 6 cameras using the video_splice program.
 2. Created algorithm for training the blind-spot detector. 
 3. Tested warping program for 3 cameras. 

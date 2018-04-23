@@ -60,7 +60,7 @@
 - <b>Current week:
 1. Helped develop the overlay program for handling the kink angle.
 2. Began creation of the training set and target for the blind-spot object detection classifier.
-3. Started developing a program to improve the frame-rate. </b>
+3. Started developing a program to improve the frame rate. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   

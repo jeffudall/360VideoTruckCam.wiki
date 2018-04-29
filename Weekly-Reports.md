@@ -79,8 +79,14 @@
 ## Week 4 - Sunday, April 22, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:
+1. Helped develop the overlay program for handling the kink angle.
+2. Began creation of the training set and target for the blind-spot object detection classifier.
+3. Started developing a program to improve the frame rate. </b> 
+- <b>Current week:
+1. Created test program for pickling the structure that stores the position data for cameras.
+2. Created test program for mapping the kink angle sensor values onto a range of rotational values.
+3. Tested the pickling and mapping programs. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   

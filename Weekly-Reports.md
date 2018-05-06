@@ -1,4 +1,4 @@
-## Week 1 - Sunday, April 1, 2018
+## Week 1 - Sunday, April 8, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b> 
@@ -24,7 +24,7 @@
 
 
 ***
-## Week 2 - Sunday, April 8, 2018
+## Week 2 - Sunday, April 15, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b>
@@ -50,7 +50,7 @@
 
 
 ***
-## Week 3 - Sunday, April 15, 2018
+## Week 3 - Sunday, April 22, 2018
 
 ### Matt Fleetwood
 - <b>Past week:
@@ -76,7 +76,7 @@
 
 
 *** 
-## Week 4 - Sunday, April 22, 2018
+## Week 4 - Sunday, April 29, 2018
 
 ### Matt Fleetwood
 - <b>Past week:
@@ -102,7 +102,7 @@
 
 
 ***
-## Week 5 - Sunday, April 29, 2018
+## Week 5 - Sunday, May 6, 2018
 
 ### Matt Fleetwood
 - <b>Past week:
@@ -128,7 +128,7 @@
 
 
 ***
-## Week 6 - Sunday, May 6, 2018
+## Week 6 - Sunday, May 13, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
@@ -148,7 +148,7 @@
 
 
 ***
-## Week 7 - Sunday, May 13, 2018
+## Week 7 - Sunday, May 20, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
@@ -168,7 +168,7 @@
 
 
 ***
-## Week 8 - Sunday, May 20, 2018
+## Week 8 - Sunday, May 27, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
@@ -188,7 +188,7 @@
 
 
 ***
-## Week 9 - Sunday, May 27, 2018
+## Week 9 - Sunday, June 3, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
@@ -208,7 +208,7 @@
 
 
 ***
-## Week 10 - Sunday, June 3, 2018
+## Week 10 - Sunday, June 10, 2018
 
 ### Matt Fleetwood
 - <b>Past week:</b>   

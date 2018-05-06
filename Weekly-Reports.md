@@ -105,8 +105,14 @@
 ## Week 5 - Sunday, April 29, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:
+1. Created test program for pickling the structure that stores the position data for cameras.
+2. Created test program for mapping the kink angle sensor values onto a range of rotational values.
+3. Tested the pickling and mapping programs. </b> 
+- <b>Current week:
+1. Tested an empirical measurement for increasing / decreasing FPS (following: https://www.pyimagesearch.com/2015/12/21/increasing-webcam-fps-with-python-and-opencv/). 
+2. Started implementing threading in order to improve latency and FPS (following the link from 1. above).
+3. Created test cases for improving latency and FPS for 1 - 6 cameras. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   

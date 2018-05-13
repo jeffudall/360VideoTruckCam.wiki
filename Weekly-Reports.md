@@ -136,7 +136,7 @@
 2. Started implementing threading in order to improve latency and FPS (following the link from 1. above).
 3. Created test cases for improving latency and FPS for 1 - 6 cameras. </b>
 - <b>Current week:</b>  
-1. Began finalizing the data and training sets for the Keras CNN model.
+1. Began finalizing the data and training sets for the Keras CNN model (following: https://keras.io/getting-started/functional-api-guide/).
 2. Started testing the CNN model in Keras for 2 - 3 target classes (cars/trucks, bikes, no objects).
 3. Discussed (with the team) the next draft for the poster, as well as the final demo.
 

@@ -131,8 +131,14 @@
 ## Week 6 - Sunday, May 13, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:</b> 
+1. Tested an empirical measurement for increasing / decreasing FPS (following: https://www.pyimagesearch.com/2015/12/21/increasing-webcam-fps-with-python-and-opencv/). 
+2. Started implementing threading in order to improve latency and FPS (following the link from 1. above).
+3. Created test cases for improving latency and FPS for 1 - 6 cameras. </b>
+- <b>Current week:</b>  
+1. Began finalizing the data and training sets for the Keras CNN model.
+2. Started testing the CNN model in Keras for 2 - 3 target classes (cars/trucks, bikes, no objects).
+3. Discussed (with the team) the next draft for the poster, as well as the final demo.
 
 ### Bruce Griffin
 - <b>Past week:</b>   

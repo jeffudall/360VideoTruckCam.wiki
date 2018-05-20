@@ -138,7 +138,7 @@
 - <b>Current week:</b>  
 1. Began finalizing the data and training sets for the Keras CNN model (following: https://keras.io/getting-started/functional-api-guide/).
 2. Started testing the CNN model in Keras for 2 - 3 target classes (cars/trucks, bikes, no objects).
-3. Discussed (with the team) the next draft for the poster, as well as the final demo.
+3. Discussed (with the team) the next draft for the poster, as well as the final demo.</b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   
@@ -157,8 +157,14 @@
 ## Week 7 - Sunday, May 20, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:</b> 
+1. Began finalizing the data and training sets for the Keras CNN model (following: https://keras.io/getting-started/functional-api-guide/).
+2. Started testing the CNN model in Keras for 2 - 3 target classes (cars/trucks, bikes, no objects).
+3. Discussed (with the team) the next draft for the poster, as well as the final demo.  </b>
+- <b>Current week:</b>  
+1. Automated resizing images for the Keras CNN.
+2. Started building the CNN model in Keras for 2 classes (three was too much because of the data).
+</b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   

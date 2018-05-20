@@ -41,7 +41,7 @@
 - <b>This week:</b>  
 
 ### Jeffrey Udall 
-- <b>Past week:</b> Met with team on Thursday. Researched truck models. Photographed truck toy model for static cab VS trailer comparison  
+- <b>Past week:</b> Met with team on Thursday. Researched truck models. Photographed truck toy model for static cab VS trailer comparison. Ordered toy truck from Amazon for $30.  
 - <b>This week:</b> Made static trailer VS cab images and added page to wiki showing options
 
 ### James Witcher
@@ -67,8 +67,8 @@
 - <b>This week:</b>   
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
-- <b>This week:</b>  
+- <b>Past week:</b> Research smaller cameras for model truck or small cardboard model
+- <b>This week:</b> Work on beta version of poster. 
 
 ### James Witcher
 - <b>Past week:</b>   
@@ -93,7 +93,7 @@
 - <b>This week:</b>   
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
+- <b>Past week:</b> Put together beta version of poster. 
 - <b>This week:</b> Make graphics overlay for truck. Look into making cardboard or PVC model.    
 
 ### James Witcher
@@ -172,7 +172,7 @@
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Worked on the first draft of the poster. Made the budget spreadsheet.   
-- <b>This week:</b> Make second draft of poster. Export truck overlay graphics.    
+- <b>This week:</b> Make second draft of poster. Export truck overlay graphics for use in display output.    
 
 ### James Witcher
 - <b>Past week:</b>   

@@ -5,22 +5,22 @@
 1. Began design for object detection classifier.
 2. Tested algorithms for video_splice and stitcher APIs.
 3. Wrote video_splice and stitcher programs. 
-- <b>Current week:</b>  
+- <b>This week:</b>  
 1. Tested video_splice program with 3 cameras.
 2. Tested corner detection program with 4 cameras.
 3. Began modifying video_splice program to incorporate 4 cameras. 
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>  
+- <b>This week:</b>  
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Added Weekly Reports page, Block Diagrams page, and Display Diagrams to Wiki and updated the Project Requirements and Home pages. Updated schedule file in MS Project.     
-- <b>Current week:</b> Meetup with team and Dan to plan out Spring term 
+- <b>This week:</b> Meetup with team and Dan to plan out Spring term 
 
 ### James Witcher
 - <b>Past week:</b>  Researched different methods to measure the kink angle came up with several possibilities. 
-- <b>Current week:</b> Spoke with group about possibilities, we decided to order 3 different sensors and measure performance.
+- <b>This week:</b> Spoke with group about possibilities, we decided to order 3 different sensors and measure performance.
 
 
 ***
@@ -31,22 +31,22 @@
 1. Tested video_splice program with 3 cameras.
 2. Tested corner detection program with 4 cameras.
 3. Began modifying video_splice program to incorporate 4 cameras.    
-- <b>Current week:</b>  
+- <b>This week:</b>  
 1. Integrated 6 cameras using the video_splice program.
 2. Created algorithm for training the blind-spot detector. 
 3. Tested warping program for 3 cameras. 
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>  
+- <b>This week:</b>  
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Met with team on Thursday. Researched truck models. Photographed truck toy model for static cab VS trailer comparison  
-- <b>Current week:</b> Made static trailer VS cab images and added page to wiki showing options
+- <b>This week:</b> Made static trailer VS cab images and added page to wiki showing options
 
 ### James Witcher
 - <b>Past week:</b> Team meeting Thursday. Gyro sensor tested. This is our worst performer.   
-- <b>Current week:</b> Potentiometer tested. Wrong sensor, I have logarithmic potentiometer. Need a linear encoder to measure angle properly.
+- <b>This week:</b> Potentiometer tested. Wrong sensor, I have logarithmic potentiometer. Need a linear encoder to measure angle properly.
 
 
 ***
@@ -57,22 +57,22 @@
 1. Integrated 6 cameras using the video_splice program.
 2. Created algorithm for training the blind-spot detector. 
 3. Tested warping program for 3 cameras. </b>   
-- <b>Current week:
+- <b>This week:
 1. Helped develop the overlay program for handling the kink angle.
 2. Began creation of the training set and target for the blind-spot object detection classifier.
 3. Started developing a program to improve the frame rate. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   
-- <b>Current week:</b>  
+- <b>This week:</b>  
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b> 
 
 
 *** 
@@ -83,22 +83,22 @@
 1. Helped develop the overlay program for handling the kink angle.
 2. Began creation of the training set and target for the blind-spot object detection classifier.
 3. Started developing a program to improve the frame rate. </b> 
-- <b>Current week:
+- <b>This week:
 1. Created test program for pickling the structure that stores the position data for cameras.
 2. Created test program for mapping the kink angle sensor values onto a range of rotational values.
 3. Tested the pickling and mapping programs. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b> Make graphics overlay for truck. Look into making cardboard or PVC model.    
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b>   
 
 
 ***
@@ -109,22 +109,22 @@
 1. Created test program for pickling the structure that stores the position data for cameras.
 2. Created test program for mapping the kink angle sensor values onto a range of rotational values.
 3. Tested the pickling and mapping programs. </b> 
-- <b>Current week:
+- <b>This week:
 1. Tested an empirical measurement for increasing / decreasing FPS (following: https://www.pyimagesearch.com/2015/12/21/increasing-webcam-fps-with-python-and-opencv/). 
 2. Started implementing threading in order to improve latency and FPS (following the link from 1. above).
 3. Created test cases for improving latency and FPS for 1 - 6 cameras. </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:</b> Made beta graphics for truck overlay. Found issue with keeping cab fixed. Logged this issue here: https://github.com/jeffudall/360VideoTruckCam/wiki/Display:-Overlay-Truck-Image  
+- <b>This week:</b> Finalize design of PVC model.  
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b>   
 
 
 ***
@@ -135,22 +135,22 @@
 1. Tested an empirical measurement for increasing / decreasing FPS (following: https://www.pyimagesearch.com/2015/12/21/increasing-webcam-fps-with-python-and-opencv/). 
 2. Started implementing threading in order to improve latency and FPS (following the link from 1. above).
 3. Created test cases for improving latency and FPS for 1 - 6 cameras. </b>
-- <b>Current week:</b>  
+- <b>This week:</b>  
 1. Began finalizing the data and training sets for the Keras CNN model (following: https://keras.io/getting-started/functional-api-guide/).
 2. Started testing the CNN model in Keras for 2 - 3 target classes (cars/trucks, bikes, no objects).
 3. Discussed (with the team) the next draft for the poster, as well as the final demo.</b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:</b> Finalized design for PVC model. Purchased and assembled model.  
+- <b>This week:</b> Work on first draft of poster.  
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b>  
 
 
 ***
@@ -161,22 +161,22 @@
 1. Began finalizing the data and training sets for the Keras CNN model (following: https://keras.io/getting-started/functional-api-guide/).
 2. Started testing the CNN model in Keras for 2 - 3 target classes (cars/trucks, bikes, no objects).
 3. Discussed (with the team) the next draft for the poster, as well as the final demo.  </b>
-- <b>Current week:</b>  
+- <b>This week:</b>  
 1. Automated resizing images for the Keras CNN.
 2. Started building the CNN model in Keras for 2 classes (three was too much because of the data).
 </b>
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>Past week:</b> Worked on the first draft of the poster. Made the budget spreadsheet.   
+- <b>This week:</b> Make second draft of poster. Export truck overlay graphics.    
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b> 
 
 
 ***
@@ -184,19 +184,19 @@
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b>> 
+- <b>This week:</b>> 
 
 
 ***
@@ -204,19 +204,19 @@
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b> 
 
 
 ***
@@ -224,19 +224,19 @@
 
 ### Matt Fleetwood
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   
-- <b>Current week:</b>   
+- <b>This week:</b>   
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>Current week:</b> 
+- <b>This week:</b> 
 
 
 ***   

@@ -164,6 +164,8 @@
 - <b>This week:</b>  
 1. Automated resizing images for the Keras CNN.
 2. Started building the CNN model in Keras for 2 classes (three was too much because of the data).
+3. Wrote blurbs for various work I've done on the project to be put onto the final poster.
+4. Helped assemble the PVC model.
 </b>
 
 ### Bruce Griffin
@@ -183,8 +185,14 @@
 ## Week 8 - Sunday, May 27, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:
+1. Automated resizing images for the Keras CNN.
+2. Started building the CNN model in Keras for 2 classes (three was too much because of the data).
+3. Wrote blurbs for various work I've done on the project to be put onto the final poster.
+4. Helped assemble the PVC model.</b>   
+- <b>This week:
+1. Started implementing the binary label, data split, and img_to_array() methods to fix the Google image dataset issues.
+</b>   
 
 ### Bruce Griffin
 - <b>Past week:</b>   

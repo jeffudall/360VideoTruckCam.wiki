@@ -192,6 +192,7 @@
 4. Helped assemble the PVC model.</b>   
 - <b>This week:
 1. Started implementing the binary label, data split, and img_to_array() methods to fix the Google image dataset issues.
+2. Tested the new source code for stitching on the Hill images: https://github.com/jeffudall/360VideoTruckCam/blob/71bea83a7c15751adaf41920b939d757d66de294/Images/warped.PNG
 </b>   
 
 ### Bruce Griffin

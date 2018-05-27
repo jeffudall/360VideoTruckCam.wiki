@@ -11,8 +11,8 @@
 3. Began modifying video_splice program to incorporate 4 cameras. 
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>  
+- <b>Past week:</b>   Researched video stitching and opencv features, discussed final demonstration ideas, got 4 cameras streaming in opencv
+- <b>This week:</b>  Tested video stitching program, attempted to stitch more than 2 cameras unsuccessfully, tested different warping techniques and observed effect on stitching
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Added Weekly Reports page, Block Diagrams page, and Display Diagrams to Wiki and updated the Project Requirements and Home pages. Updated schedule file in MS Project.     
@@ -37,8 +37,8 @@
 3. Tested warping program for 3 cameras. 
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>  
+- <b>Past week:</b> Tested video stitching program, attempted to stitch more than 2 cameras unsuccessfully, tested different warping techniques and observed effect on stitching
+- <b>This week:</b> Continued trying to stitch more than 2 cameras, started testing splicing method as an alternative, explored different warping techniques with splice method
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Met with team on Thursday. Researched truck models. Photographed truck toy model for static cab VS trailer comparison. Ordered toy truck from Amazon for $30.  
@@ -63,8 +63,8 @@
 3. Started developing a program to improve the frame rate. </b>
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Continued trying to stitch more than 2 cameras, started testing splicing method as an alternative, explored different warping techniques with splice method
+- <b>This week:</b> Added 2 more cameras (6 total) to the system and placed video streams on a single palette, wrote code to rotate a stream for initial layout, wrote code to manipulate individual streams as truck turns, discussed options for model
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Research smaller cameras for model truck or small cardboard model
@@ -89,8 +89,8 @@
 3. Tested the pickling and mapping programs. </b>
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Added 2 more cameras (6 total) to the system and placed video streams on a single palette, wrote code to rotate a stream for initial layout, wrote code to manipulate individual streams as truck turns, discussed options for model
+- <b>This week:</b> Found out that as a camera turns a black frame stays in its place, wrote code to make video streams transparent to compensate for this
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Put together beta version of poster. 
@@ -115,8 +115,8 @@
 3. Created test cases for improving latency and FPS for 1 - 6 cameras. </b>
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Found out that as a camera turns a black frame stays in its place, wrote code to make video streams transparent to compensate for this
+- <b>This week:</b> Set up 6 cameras on two tables stacked, determined that a quick method to place video streams on palette needs to be solved, wrote code to use keyboard keys to move video on palette, purchased supplies for model and cut pvc to proper lengths
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Made beta graphics for truck overlay. Found issue with keeping cab fixed. Logged this issue here: https://github.com/jeffudall/360VideoTruckCam/wiki/Display:-Overlay-Truck-Image  
@@ -141,8 +141,8 @@
 3. Discussed (with the team) the next draft for the poster, as well as the final demo.</b>
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Set up 6 cameras on two tables stacked, determined that a quick method to place video streams on palette needs to be solved, wrote code to use keyboard keys to move video on palette, purchased supplies for model and cut pvc to proper lengths
+- <b>This week:</b> Built PVC model, tried to add 2 more cameras (8 total) to program but this causes a crash, 7 cameras seems to be the maximum
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Finalized design for PVC model. Purchased and assembled model.  
@@ -169,8 +169,8 @@
 </b>
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Built PVC model, tried to add 2 more cameras (8 total) to program but this causes a crash, 7 cameras seems to be the maximum
+- <b>This week:</b> Mounted cameras to model using usb extensions, determined final model length that can be covered by 7 cameras, determined camera position on model to provide continuous video coverage at max kink angle
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Worked on the first draft of the poster. Made the budget spreadsheet.   
@@ -199,7 +199,7 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 </b>   
 
 ### Bruce Griffin
-- <b>Past week:</b>   
+- <b>Past week:</b> Mounted cameras to model using usb extensions, determined final model length that can be covered by 7 cameras, determined camera position on model to provide continuous video coverage at max kink angle
 - <b>This week:</b>   
 
 ### Jeffrey Udall 

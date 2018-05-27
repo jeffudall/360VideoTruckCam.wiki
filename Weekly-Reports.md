@@ -71,8 +71,8 @@
 - <b>This week:</b> Work on beta version of poster. 
 
 ### James Witcher
-- <b>Past week:</b>   
-- <b>This week:</b> 
+- <b>Past week:</b> Tested the linear encoder and realized that I had ordered the wrong type (Logarithmic vs. Linear) The correct encoder is on order.
+- <b>This week:</b> Will begin testing these encoders to determine which is more feasible (rotary or linear Pot.)
 
 
 *** 
@@ -97,8 +97,8 @@
 - <b>This week:</b> Make graphics overlay for truck. Look into making cardboard or PVC model.    
 
 ### James Witcher
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Linear pot is working out put is a numeric number 1-1024
+- <b>This week:</b> This week I will investigate how to turn these values into degrees.
 
 
 ***
@@ -123,8 +123,8 @@
 - <b>This week:</b> Finalize design of PVC model.  
 
 ### James Witcher
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Linear pot no longer works. I think it may have been damaged in my tool box. Will order a more robust version. Good thing I have not started the CAD drawing.
+- <b>This week:</b> Began testing rotary encoder. Was not able to get values that made any sense. After some investigation I realized that I need a specific tool that will control the distance between rotor and the sensor.....But its $60... So there is that.
 
 
 ***
@@ -149,8 +149,8 @@
 - <b>This week:</b> Work on first draft of poster.  
 
 ### James Witcher
-- <b>Past week:</b>   
-- <b>This week:</b>  
+- <b>Past week:</b> Bruce Jeff and I met at learned how to cut PVC pipe for about 3 hours and had awesome ramen!!!  
+- <b>This week:</b> Will begin the 3D CAD work to integrate the Linear pot with our model truck for the demo.
 
 
 ***
@@ -177,7 +177,7 @@
 - <b>This week:</b> Make second draft of poster. Export truck overlay graphics for use in display output.    
 
 ### James Witcher
-- <b>Past week:</b>   
+- <b>Past week:</b> First pass of kink angle measurement solution finished. Sent images of drawings to team for consideration. Will place these images on git hub.  
 - <b>This week:</b> 
 
 

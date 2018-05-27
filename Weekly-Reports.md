@@ -178,7 +178,8 @@
 
 ### James Witcher
 - <b>Past week:</b> First pass of kink angle measurement solution finished. Sent images of drawings to team for consideration. Will place these images on git hub.  
-- <b>This week:</b> 
+- <b>This week:</b> Added the kink angle solution to Git Hub.....
+https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 
 
 ***

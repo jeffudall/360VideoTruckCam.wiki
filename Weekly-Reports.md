@@ -195,7 +195,7 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 1. Started implementing the binary label, data split, and img_to_array() methods to fix the Google image dataset issues.
 2. Tested the new source code for stitching on the Hill images: https://github.com/jeffudall/360VideoTruckCam/blob/71bea83a7c15751adaf41920b939d757d66de294/Images/warped.PNG
 3. Tested a small (32, 32, 3) dataset for truck, car, and road (32, 32, 3) images on the Keras CNN achieving 87% accuracy in 100 epochs.
-4. Tested the CNN net for truck, car, and road (96, 96, 3) images achieving 92% accuracy in 100 epochs.
+4. Tested the CNN net for truck, car, and road (96, 96, 3) images achieving 93% accuracy in 100 epochs.
 </b>   
 
 ### Bruce Griffin

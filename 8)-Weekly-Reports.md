@@ -215,8 +215,16 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 ## Week 9 - Sunday, June 3, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:
+1. Started implementing the binary label, data split, and img_to_array() methods to fix the Google image dataset issues.
+2. Tested the new source code for stitching on the Hill images: https://github.com/jeffudall/360VideoTruckCam/blob/71bea83a7c15751adaf41920b939d757d66de294/Images/warped.PNG
+3. Tested a small (32, 32, 3) dataset for truck, car, and road (32, 32, 3) images on the Keras CNN achieving 87% accuracy in 100 epochs.
+4. Tested the CNN net for truck, car, and road (96, 96, 3) images achieving 93% accuracy in 100 epochs.</b>   
+- <b>This week:
+1. Created a blindspot_detect() function to ultimately notify the driver if a truck or car is present.
+2. Tested the blindspot_detect() function on car, truck, and road images.
+3. Started writing a function to automate testing the blindspot_detect() function.
+</b>     
 
 ### Bruce Griffin
 - <b>Past week:</b>   

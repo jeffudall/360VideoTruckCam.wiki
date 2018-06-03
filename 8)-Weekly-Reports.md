@@ -231,8 +231,8 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 - <b>This week:</b>   
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Finished final poster after multiple drafts and input from group members and advisor. Turned in final poster to Theresa in the ECE department for printing.   
+- <b>This week:</b> Pick up poster from printer. Troubleshoot-camera setup on PVC model. Film testing of camera program demo. Make final gifs showing example of final program output. Export final truck angle images. Show poster and demo our project at the poster session on Friday, June 8.    
 
 ### James Witcher
 - <b>Past week:</b>   
@@ -243,20 +243,16 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 ## Week 10 - Sunday, June 10, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b>    
 
 ### Bruce Griffin
 - <b>Past week:</b>   
-- <b>This week:</b>   
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   
-- <b>This week:</b>   
 
 ### James Witcher
 - <b>Past week:</b>   
-- <b>This week:</b> 
 
 
 ***   

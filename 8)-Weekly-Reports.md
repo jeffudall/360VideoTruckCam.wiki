@@ -243,7 +243,16 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 ## Week 10 - Sunday, June 10, 2018
 
 ### Matt Fleetwood
-- <b>Past week:</b>    
+- <b>Past week:
+1. Created a blindspot_detect() function to ultimately notify the driver if a truck or car is present.
+2. Tested the blindspot_detect() function on car, truck, and road images.
+3. Started writing a function to automate testing the blindspot_detect() function.</b>   
+- <b>This week:
+1. Wrote and tested the blindspot_demo.py script.
+2. Presented blindspot_demo program to Dan.
+3. Presented posters for final presentation.
+4. Updated GitHub README for links with final video results.
+</b>      
 
 ### Bruce Griffin
 - <b>Past week:</b>   

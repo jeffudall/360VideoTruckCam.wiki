@@ -207,7 +207,7 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 - <b>This week:</b> Talk to group about poster. Gather files/text/suggestions/edits. Impliment final poster. Turn in for printing on Tuesday. Help troubleshoot PVC model camera setup.  
 
 ### James Witcher
-- <b>Past week:</b>   
+- <b>Past week:</b> 
 - <b>This week:</b>> 
 
 

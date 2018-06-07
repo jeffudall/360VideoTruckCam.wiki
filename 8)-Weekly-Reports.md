@@ -200,7 +200,7 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 
 ### Bruce Griffin
 - <b>Past week:</b> Mounted cameras to model using usb extensions, determined final model length that can be covered by 7 cameras, determined camera position on model to provide continuous video coverage at max kink angle
-- <b>This week:</b>   
+- <b>This week:</b> Cameras don't function properly on model, opencv keeps crashing when cameras are on model. When cameras are removed from model system operates fine. 
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Make advanced draft of poster.    
@@ -227,8 +227,8 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 </b>     
 
 ### Bruce Griffin
-- <b>Past week:</b>   
-- <b>This week:</b>   
+- <b>Past week:</b> Came to the conclusion that the PVC model is generating static electricity which interferes with cables running across model. Made last minute decision to abandon model and mount cameras on tables to demonstrate system
+- <b>This week:</b> Set up cameras on tables and a refrigerator and calibrated camera system. Overlayed truck image on the camera output. Created presentation gif of final system. 
 
 ### Jeffrey Udall 
 - <b>Past week:</b> Finished final poster after multiple drafts and input from group members and advisor. Turned in final poster to Theresa in the ECE department for printing.   
@@ -255,7 +255,7 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 </b>      
 
 ### Bruce Griffin
-- <b>Past week:</b>   
+- <b>Past week:</b> Finalized birds eye camera system, edited presentation gif. Completed capstone poster session.
 
 ### Jeffrey Udall 
 - <b>Past week:</b>   

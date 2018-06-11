@@ -258,7 +258,7 @@ https://github.com/jeffudall/360VideoTruckCam/wiki/Kink-Angle-Measurment
 - <b>Past week:</b> Finalized birds eye camera system, edited presentation gif. Completed capstone poster session.
 
 ### Jeffrey Udall 
-- <b>Past week:</b>   
+- <b>Past week:</b> Practiced demonstration dialogue, smoothed out presentation gif, created finalized gif showing camera overlay distribution change when truck turns   
 
 ### James Witcher
 - <b>Past week:</b>   
